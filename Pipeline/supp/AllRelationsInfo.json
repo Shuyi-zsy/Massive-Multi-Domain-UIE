@@ -1,0 +1,2334 @@
+{
+    "conflict": {
+        "ID": "P607",
+        "Description": "battles, wars or other military engagements in which the person or item participated"
+    },
+    "has part(s)": {
+        "ID": "P527",
+        "Description": "part of this subject; inverse property of \"part of\" (P361). See also \"has parts of the class\" (P2670)."
+    },
+    "founded by": {
+        "ID": "P112",
+        "Description": "founder or co-founder of this organization, religion, place or entity"
+    },
+    "capital": {
+        "ID": "P36",
+        "Description": "seat of government of a country, province, state or other type of administrative territorial entity"
+    },
+    "location": {
+        "ID": "P625",
+        "Description": "geocoordinates of the subject. For Earth, please note that only WGS84 coordinating system is supported at the moment"
+    },
+    "place of birth": {
+        "ID": "P19",
+        "Description": "most specific known birth location of a person, animal or fictional character"
+    },
+    "part of": {
+        "ID": "P361",
+        "Description": "object of which the subject is a part (if this subject is already part of object A which is a part of object B, then please only make the subject part of object A), inverse property of \"has part\" (P527, see also \"has parts of the class\" (P2670))"
+    },
+    "subclass of": {
+        "ID": "P279",
+        "Description": "this item is a subclass (subset) of that item; ALL instances of this item are instances of that item; different from P31 (instance of), e.g.: volcano is a subclass of mountain (and an instance of volcanic landform); Everest is an instance of mountain"
+    },
+    "headquarters location": {
+        "ID": "P159",
+        "Description": "city or town where an organization's headquarters is or has been situated. Use P276 qualifier for specific building"
+    },
+    "time period": {
+        "ID": "P1264",
+        "Description": "time period when a statement is valid"
+    },
+    "country of citizenship": {
+        "ID": "P27",
+        "Description": "the object is a country that recognizes the subject as its citizen"
+    },
+    "follows": {
+        "ID": "P155",
+        "Description": "immediately prior item in a series of which the subject is a part, preferably use as qualifier of P179 [if the subject has replaced the preceding item, e.g. political offices, use \"replaces\" (P1365)]"
+    },
+    "said to be the same as": {
+        "ID": "P460",
+        "Description": "this item is said to be the same as that item, though this may be uncertain or disputed"
+    },
+    "language used": {
+        "ID": "P1412",
+        "Description": "language(s) that a person or a people speaks, writes or signs, including the native language(s)"
+    },
+    "spouse": {
+        "ID": "P26",
+        "Description": "the subject has the object as their spouse (husband, wife, partner, etc.). Use \"unmarried partner\" (P451) for non-married companions"
+    },
+    "continent": {
+        "ID": "P30",
+        "Description": "continent of which the subject is a part"
+    },
+    "participant": {
+        "ID": "P710",
+        "Description": "person, group of people or organization (object) that actively takes/took part in an event or process (subject).  Preferably qualify with \"object has role\" (P3831). Use P1923 for participants that are teams."
+    },
+    "country": {
+        "ID": "P17",
+        "Description": "sovereign state that this item is in (not to be used for human beings)"
+    },
+    "affiliation": {
+        "ID": "P1416",
+        "Description": "organization that a person or organization is affiliated with (not necessarily member of or employed by)"
+    },
+    "opposite of": {
+        "ID": "P461",
+        "Description": "item that is in some way the opposite of this item"
+    },
+    "located in the administrative territorial entity": {
+        "ID": "P131",
+        "Description": "the item is located on the territory of the following administrative entity. Use P276 for specifying locations that are non-administrative places and for items about events. Use P1382 if the item falls only partially into the administrative entity."
+    },
+    "country of origin": {
+        "ID": "P495",
+        "Description": "country of origin of this item (creative work, food, phrase, product, etc.)"
+    },
+    "applies to jurisdiction": {
+        "ID": "P1001",
+        "Description": "the item (institution, law, public office, public register...) or statement belongs to or has power over or applies to the value (a territorial jurisdiction: a country, state, municipality, ...)"
+    },
+    "languages spoken, written or signed": {
+        "ID": "P1412",
+        "Description": "language(s) that a person or a people speaks, writes or signs, including the native language(s)"
+    },
+    "member of": {
+        "ID": "P102",
+        "Description": "the political party of which a person is or has been a member or otherwise affiliated"
+    },
+    "archives at": {
+        "ID": "P485",
+        "Description": "the institution holding the subject's archives"
+    },
+    "indigenous to": {
+        "ID": "P2341",
+        "Description": "place or ethnic group where a language, art genre, cultural tradition or expression, cooking style or food, or biological species or variety is found (or was originally found)"
+    },
+    "official language": {
+        "ID": "P37",
+        "Description": "language designated as official by this item"
+    },
+    "territory claimed by": {
+        "ID": "P1336",
+        "Description": "administrative divisions that claim control of a given area"
+    },
+    "author": {
+        "ID": "P50",
+        "Description": "main creator(s) of a written work (use on works, not humans); use P2093 (author name string) when Wikidata item is unknown or does not exist"
+    },
+    "field of work": {
+        "ID": "P101",
+        "Description": "specialization of a person or organization; see P106 for the occupation"
+    },
+    "has effect": {
+        "ID": "P1542",
+        "Description": "effect of this item"
+    },
+    "diplomatic relation": {
+        "ID": "P530",
+        "Description": "diplomatic relations of the country"
+    },
+    "separated from": {
+        "ID": "P807",
+        "Description": "subject was founded or started by separating from identified object"
+    },
+    "operating area": {
+        "ID": "P2541",
+        "Description": "geographic area or jurisdiction an organisation or industry operates in, serves, or has responsibility for"
+    },
+    "director / manager": {
+        "ID": "P1037",
+        "Description": "person who manages any kind of group"
+    },
+    "contains the administrative territorial entity": {
+        "ID": "P150",
+        "Description": "(list of) direct subdivisions of an administrative territorial entity"
+    },
+    "residence": {
+        "ID": "P551",
+        "Description": "the place where the person is or has been, resident"
+    },
+    "location of formation": {
+        "ID": "P740",
+        "Description": "location where a group or organization was formed"
+    },
+    "sex or gender": {
+        "ID": "P21",
+        "Description": "sex or gender identity of human or animal. For human: male, female, non-binary, intersex, transgender female, transgender male, agender, etc. For animal: male organism, female organism. Groups of same gender use subclass of (P279)"
+    },
+    "place of publication": {
+        "ID": "P291",
+        "Description": "geographical place of publication of the edition (use 1st edition when referring to works)"
+    },
+    "followed by": {
+        "ID": "P156",
+        "Description": "immediately following item in a series of which the subject is a part, preferably use as qualifier of P179 [if the subject has been replaced, e.g. political offices, use \"replaced by\" (P1366)]"
+    },
+    "owned by": {
+        "ID": "P127",
+        "Description": "owner of the subject"
+    },
+    "educated at": {
+        "ID": "P69",
+        "Description": "educational institution attended by subject"
+    },
+    "different from": {
+        "ID": "P1889",
+        "Description": "item that is different from another item, with which it may be confused"
+    },
+    "shares border with": {
+        "ID": "P47",
+        "Description": "countries or administrative subdivisions, of equal level, that this item borders, either by land or water. A single common point is enough."
+    },
+    "place of death": {
+        "ID": "P20",
+        "Description": "most specific known (e.g. city instead of country, or hospital instead of city) death location of a person, animal or fictional character"
+    },
+    "made from material": {
+        "ID": "P186",
+        "Description": "material the subject or the object is made of or derived from (do not confuse with P10672 which is used for processes)"
+    },
+    "main subject": {
+        "ID": "P921",
+        "Description": "primary topic of a work (see also P180: depicts)"
+    },
+    "native language": {
+        "ID": "P103",
+        "Description": "language or languages a person has learned from early childhood"
+    },
+    "associated hazard": {
+        "ID": "P3335",
+        "Description": "hazards implicit in the subject item: that a sign warns of; that one may encounter in this place, on this thoroughfare; that are inherent properties of (or threats to) the subject; etc."
+    },
+    "located in/on physical feature": {
+        "ID": "P706",
+        "Description": "located on the specified (geo)physical feature. Should not be used when the value is only political/administrative (P131) or a mountain range (P4552)."
+    },
+    "symptoms and signs": {
+        "ID": "P780",
+        "Description": "possible symptoms or signs of a medical condition"
+    },
+    "language of work or name": {
+        "ID": "P407",
+        "Description": "language associated with this creative work (such as books, shows, songs, broadcasts or websites) or a name (for persons use \"native language\" (P103) and \"languages spoken, written or signed\" (P1412))"
+    },
+    "taxon range": {
+        "ID": "P9714",
+        "Description": "geographic area(s) where a taxon is found"
+    },
+    "this taxon is source of": {
+        "ID": "P1672",
+        "Description": "links a taxon to natural products it produces. Note that it does not say \"this taxon is the source of\" or \"this taxon is a source of\" as this may vary. Some products may be yielded by more than one taxon."
+    },
+    "model item": {
+        "ID": "P5869",
+        "Description": "defines which item is a best practice example of modelling a subject, which is described by the value of this property, usage instructions at Wikidata:Model items"
+    },
+    "instance of": {
+        "ID": "P31",
+        "Description": "that class of which this subject is a particular example and member; different from P279 (subclass of); for example: K2 is an instance of mountain; volcano is a subclass of mountain (and an instance of volcanic landform)"
+    },
+    "has cause": {
+        "ID": "P828",
+        "Description": "underlying cause, entity that ultimately resulted in this effect"
+    },
+    "capital of": {
+        "ID": "P1376",
+        "Description": "country, state, department, canton or other administrative division of which the municipality is the governmental seat"
+    },
+    "significant event": {
+        "ID": "P793",
+        "Description": "significant or notable events associated with the subject"
+    },
+    "day in year for periodic occurrence": {
+        "ID": "P837",
+        "Description": "when a specific holiday or periodic event occurs. Can be used as property or qualifier"
+    },
+    "employer": {
+        "ID": "P108",
+        "Description": "person or organization for which the subject works or worked"
+    },
+    "uses": {
+        "ID": "P4510",
+        "Description": "essential component or tool that was used in this project"
+    },
+    "domain of saint or deity": {
+        "ID": "P2925",
+        "Description": "domain(s) which this saint or deity controls or protects"
+    },
+    "located in time zone": {
+        "ID": "P421",
+        "Description": "time zone for this item"
+    },
+    "writing language": {
+        "ID": "P6886",
+        "Description": "language in which the writer has written their work"
+    },
+    "influenced by": {
+        "ID": "P737",
+        "Description": "this person, idea, etc. is informed by that other person, idea, etc., e.g. “Heidegger was influenced by Aristotle”"
+    },
+    "located in or next to body of water": {
+        "ID": "P206",
+        "Description": "body of water on or next to which a place is located"
+    },
+    "suggests the existence of": {
+        "ID": "P5132",
+        "Description": "medical conditions associated with the subject medical finding"
+    },
+    "medical condition treated": {
+        "ID": "P2175",
+        "Description": "disease that this pharmaceutical drug, procedure, or therapy is used to treat"
+    },
+    "lowest point": {
+        "ID": "P1589",
+        "Description": "point with lowest elevation in a region or path"
+    },
+    "family name": {
+        "ID": "P734",
+        "Description": "part of full name of person"
+    },
+    "contains": {
+        "ID": "P527",
+        "Description": "part of this subject; inverse property of \"part of\" (P361). See also \"has parts of the class\" (P2670)."
+    },
+    "history of topic": {
+        "ID": "P2184",
+        "Description": "item about the historical development of a subject's topic, example: \"history of Argentina\" for \"Argentina\". To list key events of the topic, use \"significant event\" (P793)"
+    },
+    "basin country": {
+        "ID": "P205",
+        "Description": "country that have drainage to/from or border the body of water"
+    },
+    "endemic to": {
+        "ID": "P183",
+        "Description": "sole location or habitat type where the taxon lives"
+    },
+    "mountain range": {
+        "ID": "P4552",
+        "Description": "range or subrange to which the geographical item belongs"
+    },
+    "facet of": {
+        "ID": "P1269",
+        "Description": "topic of which this item is an aspect; item that offers a broader perspective on the same topic"
+    },
+    "measurement scale": {
+        "ID": "P1880",
+        "Description": "scale by which a phenomenon is measured"
+    },
+    "historic county": {
+        "ID": "P7959",
+        "Description": "traditional, geographical division of Great Britain and Ireland"
+    },
+    "medical examination": {
+        "ID": "P923",
+        "Description": "examinations that might be used to diagnose and/or prognose the medical condition"
+    },
+    "allegiance": {
+        "ID": "P945",
+        "Description": "country (or other power) that the person or group serves"
+    },
+    "found in taxon": {
+        "ID": "P703",
+        "Description": "the taxon in which the item can be found"
+    },
+    "risk factor": {
+        "ID": "P5642",
+        "Description": "factor associated with a high prevalence of a particular gene, disease or characteristic. These factors can be country of origin, country of citizenship, race, gender, occupation, anamnesis, etc."
+    },
+    "award received": {
+        "ID": "P166",
+        "Description": "award or recognition received by a person, organization or creative work"
+    },
+    "manifestation of": {
+        "ID": "P1557",
+        "Description": "inherent and characteristic embodiment of a given concept"
+    },
+    "twinned administrative body": {
+        "ID": "P190",
+        "Description": "twin towns, sister cities, twinned municipalities and other localities that have a partnership or cooperative agreement, either legally or informally acknowledged by their governments"
+    },
+    "parent organization": {
+        "ID": "P749",
+        "Description": "parent organization of an organization, opposite of subsidiaries (P355)"
+    },
+    "notable work": {
+        "ID": "P800",
+        "Description": "notable scientific, artistic or literary work, or other work of significance among subject's works"
+    },
+    "replaces": {
+        "ID": "P1365",
+        "Description": "person, state or item replaced. Use \"structure replaces\" (P1398) for structures. Use \"follows\" (P155) if the previous item was not replaced or predecessor and successor are identical"
+    },
+    "religion or worldview": {
+        "ID": "P140",
+        "Description": "religion of a person, organization or religious building, or associated with this subject"
+    },
+    "child": {
+        "ID": "P40",
+        "Description": "subject has object as child. Do not use for stepchildren—use \"relative\" (P1038), qualified with \"type of kinship\" (P1039)"
+    },
+    "publisher": {
+        "ID": "P123",
+        "Description": "organization or person responsible for publishing books, periodicals, printed music, podcasts, games or software"
+    },
+    "foundational text": {
+        "ID": "P457",
+        "Description": "text through which an institution or object has been created or established"
+    },
+    "studied in": {
+        "ID": "P2579",
+        "Description": "subject is studied by this science or domain"
+    },
+    "has characteristic": {
+        "ID": "P1552",
+        "Description": "inherent or distinguishing quality or feature of the entity. Use a more specific property when possible"
+    },
+    "presenter": {
+        "ID": "P664",
+        "Description": "person or institution organizing an event"
+    },
+    "partially coincident with": {
+        "ID": "P1382",
+        "Description": "object that partially overlaps with the subject in its instances, parts, or members"
+    },
+    "replaced by": {
+        "ID": "P1366",
+        "Description": "other person or item which continues the item by replacing it in its role. Use P156 (\"followed by\") if the item is not replaced nor identical, but adds to the series (e.g. books in a series)."
+    },
+    "official religion": {
+        "ID": "P3075",
+        "Description": "official religion in this administrative entity"
+    },
+    "operator": {
+        "ID": "P137",
+        "Description": "person, profession, organization or entity that operates the equipment, facility, or service"
+    },
+    "named after": {
+        "ID": "P138",
+        "Description": "entity or event that inspired the subject's name, or namesake (in at least one language). Qualifier \"applies to name\" (P5168) can be used to indicate which one"
+    },
+    "next higher rank": {
+        "ID": "P3730",
+        "Description": "higher rank or level in a ranked hierarchy like sport league, military ranks. If there are several possible, list each one and qualify with \"criterion used\" (P1013), avoid using ranks and date qualifiers. For sports leagues/taxa, use specific properties instead."
+    },
+    "main regulatory text": {
+        "ID": "P92",
+        "Description": "text setting the main rules by which the subject is regulated"
+    },
+    "official observer status in organisation": {
+        "ID": "P10624",
+        "Description": "Organisation by which the subject is granted observer status"
+    },
+    "military branch": {
+        "ID": "P241",
+        "Description": "branch to which this military unit, award, office, or person belongs, e.g. Royal Navy"
+    },
+    "partnership with": {
+        "ID": "P1327",
+        "Description": "professional collaborator"
+    },
+    "is the study of": {
+        "ID": "P2578",
+        "Description": "the object that an academic field studies; distinct from field of work (P101), which is used for human, organization, etc."
+    },
+    "maintained by": {
+        "ID": "P126",
+        "Description": "person or organization in charge of keeping the subject (for instance an infrastructure) in functioning order"
+    },
+    "located in the present-day administrative territorial entity": {
+        "ID": "P3842",
+        "Description": "the item was located in the territory of this present-day administrative unit; however the two did not at any point coexist in time"
+    },
+    "grants": {
+        "ID": "P5460",
+        "Description": "confers degree, honor, award, prize, title, certificate or medal denoting achievement to a person or organization"
+    },
+    "commissioned by": {
+        "ID": "P88",
+        "Description": "person or organization that commissioned this work"
+    },
+    "published in": {
+        "ID": "P1433",
+        "Description": "larger work that a given work was published in, like a book, journal or music album"
+    },
+    "original broadcaster": {
+        "ID": "P449",
+        "Description": "network(s) or service(s) that originally broadcast a radio or television program"
+    },
+    "practiced by": {
+        "ID": "P3095",
+        "Description": "type of agents that study this subject or work in this field"
+    },
+    "has use": {
+        "ID": "P366",
+        "Description": "main use of the subject (includes current and former usage)"
+    },
+    "screenwriter": {
+        "ID": "P58",
+        "Description": "person(s) who wrote the script for subject item"
+    },
+    "product, material, or service produced or provided": {
+        "ID": "P1056",
+        "Description": "material or product produced or sold by an organization, industry, facility, or process"
+    },
+    "ethnic group": {
+        "ID": "P172",
+        "Description": "subject's ethnicity (consensus is that a VERY high standard of proof is needed for this field to be used. In general this means 1) the subject claims it themselves, or 2) it is widely agreed on by scholars, or 3) is fictional and portrayed as such)"
+    },
+    "writable file format": {
+        "ID": "P1073",
+        "Description": "file format a program can create and/or write to"
+    },
+    "developer": {
+        "ID": "P61",
+        "Description": "subject who discovered, first described, invented, or developed this discovery or invention or scientific hypothesis or theory"
+    },
+    "executive body": {
+        "ID": "P208",
+        "Description": "branch of government for the daily administration of the territorial entity"
+    },
+    "parent astronomical body": {
+        "ID": "P397",
+        "Description": "major astronomical body the item belongs to"
+    },
+    "tributary": {
+        "ID": "P974",
+        "Description": "watercourse that flows into an other one (for lake inflows use P200)"
+    },
+    "readable file format": {
+        "ID": "P1072",
+        "Description": "file format a program can open and read"
+    },
+    "characters": {
+        "ID": "P674",
+        "Description": "characters which appear in this item (like plays, operas, operettas, books, comics, films, TV series, video games)"
+    },
+    "comorbidity": {
+        "ID": "P7500",
+        "Description": "presence of one or more additional conditions co-occurring with (that is, concomitant or concurrent with) a primary condition"
+    },
+    "student": {
+        "ID": "P802",
+        "Description": "notable student(s) of the subject individual"
+    },
+    "student of": {
+        "ID": "P69",
+        "Description": "educational institution attended by subject"
+    },
+    "organizer": {
+        "ID": "P664",
+        "Description": "person or institution organizing an event"
+    },
+    "software engine": {
+        "ID": "P408",
+        "Description": "software engine employed by the subject item"
+    },
+    "licensed to broadcast to": {
+        "ID": "P1408",
+        "Description": "place that a radio/TV station is licensed/required to broadcast to"
+    },
+    "connects with": {
+        "ID": "P2789",
+        "Description": "item with which the item is physically connected"
+    },
+    "sport": {
+        "ID": "P641",
+        "Description": "sport that the subject participates or participated in or is associated with"
+    },
+    "has subsidiary": {
+        "ID": "P355",
+        "Description": "subsidiary of a company or organization; generally a fully owned separate corporation. Compare with \"business division\" (P199). Opposite of parent organization (P749)."
+    },
+    "manufacturer": {
+        "ID": "P176",
+        "Description": "(main or final) manufacturer or producer of this product"
+    },
+    "regulated by": {
+        "ID": "P92",
+        "Description": "text setting the main rules by which the subject is regulated"
+    },
+    "owner of": {
+        "ID": "P1830",
+        "Description": "entities owned by the subject"
+    },
+    "authority": {
+        "ID": "P797",
+        "Description": "entity having executive power on given entity"
+    },
+    "given name": {
+        "ID": "P735",
+        "Description": "first name or another given name of this person; values used with the property should not link disambiguations nor family names"
+    },
+    "discoverer or inventor": {
+        "ID": "P61",
+        "Description": "subject who discovered, first described, invented, or developed this discovery or invention or scientific hypothesis or theory"
+    },
+    "distributed by": {
+        "ID": "P750",
+        "Description": "distributor of a creative work; distributor for a record label; news agency; film distributor"
+    },
+    "doctoral advisor": {
+        "ID": "P184",
+        "Description": "person who supervised the doctorate or PhD thesis of the subject"
+    },
+    "set in environment": {
+        "ID": "P8411",
+        "Description": "environment (geographic feature, building type, etc.) the narrative work is set in"
+    },
+    "used by": {
+        "ID": "P1535",
+        "Description": "item or concept that makes use of the subject (use sub-properties when appropriate)"
+    },
+    "has edition or translation": {
+        "ID": "P747",
+        "Description": "item that is an edition or translation of this item"
+    },
+    "dialect of": {
+        "ID": "P4913",
+        "Description": "language of which an item with this property is a dialect. Use in addition to \"subclass of\" (P279) if a languoid is also considered a dialect."
+    },
+    "genre": {
+        "ID": "P136",
+        "Description": "creative work's genre or an artist's field of work (P101). Use main subject (P921) to relate creative works to their topic"
+    },
+    "writing system": {
+        "ID": "P282",
+        "Description": "alphabet, character set or other system of writing used by a language, word, or text, supported by a typeface"
+    },
+    "based on": {
+        "ID": "P144",
+        "Description": "the work(s) or inputs used as the basis for subject item; for fictional analog use P1074"
+    },
+    "highest judicial authority": {
+        "ID": "P209",
+        "Description": "supreme judicial body within a country, administrative division, or other organization"
+    },
+    "court": {
+        "ID": "P4884",
+        "Description": "specific court a legal case is or was heard or decided in"
+    },
+    "research intervention": {
+        "ID": "P4844",
+        "Description": "the focus of an experiment, also called the experimental variable, research activity, or study intervention"
+    },
+    "plaintiff": {
+        "ID": "P1620",
+        "Description": "party who initiates a lawsuit"
+    },
+    "legislated by": {
+        "ID": "P467",
+        "Description": "indicates that an act or bill was passed by a legislature. The value can be a particular session of the legislature"
+    },
+    "creator": {
+        "ID": "P50",
+        "Description": "main creator(s) of a written work (use on works, not humans); use P2093 (author name string) when Wikidata item is unknown or does not exist"
+    },
+    "legislative body": {
+        "ID": "P194",
+        "Description": "legislative body governing this entity; political institution with elected representatives, such as a parliament/legislature or council"
+    },
+    "narrative location": {
+        "ID": "P840",
+        "Description": "the narrative of the work is set in this location"
+    },
+    "meeting of": {
+        "ID": "P13188",
+        "Description": "subject is a meeting or session of this organization"
+    },
+    "organization directed by the office or position": {
+        "ID": "P2389",
+        "Description": "organization which is directed by this office"
+    },
+    "work location": {
+        "ID": "P937",
+        "Description": "location where persons or organisations were actively participating in employment, business or other work"
+    },
+    "office held by head of state": {
+        "ID": "P1906",
+        "Description": "political office that is fulfilled by the head of state of this item"
+    },
+    "subject has role": {
+        "ID": "P2868",
+        "Description": "role/generic identity of the item (\"subject\") in the context of a statement. For the role of the value of the statement (\"object\"), use P3831 (\"object has role\"). For acting roles, use P453 (\"character role\"). For persons, use P39."
+    },
+    "proxy": {
+        "ID": "P1393",
+        "Description": "person authorized to act for another"
+    },
+    "develops from": {
+        "ID": "P3094",
+        "Description": "this class of items develops from another class of items (biology)"
+    },
+    "is metaclass for": {
+        "ID": "P8225",
+        "Description": "all instances of the subject are subclasses of the object"
+    },
+    "taxon rank": {
+        "ID": "P105",
+        "Description": "level in a taxonomic hierarchy"
+    },
+    "canonization status": {
+        "ID": "P411",
+        "Description": "formal stage in the process of attaining sainthood per the subject's religious organization"
+    },
+    "parent taxon": {
+        "ID": "P171",
+        "Description": "closest parent taxon of the taxon in question"
+    },
+    "physically interacts with": {
+        "ID": "P129",
+        "Description": "physical entity that the subject interacts with"
+    },
+    "field of this occupation": {
+        "ID": "P425",
+        "Description": "field corresponding to this occupation or profession (use only for occupations/professions - for people use Property:P101, for companies use P452)"
+    },
+    "doctoral student": {
+        "ID": "P185",
+        "Description": "doctoral student(s) of a professor"
+    },
+    "enclave within": {
+        "ID": "P501",
+        "Description": "territory is entirely surrounded (enclaved) by the other territory"
+    },
+    "programmed in": {
+        "ID": "P277",
+        "Description": "the programming language(s) in which the software is developed"
+    },
+    "depositary": {
+        "ID": "P2058",
+        "Description": "depositary of the treaty"
+    },
+    "contains settlement": {
+        "ID": "P1383",
+        "Description": "settlement which an administrative division contains"
+    },
+    "contributing factor of": {
+        "ID": "P1537",
+        "Description": "thing that is significantly influenced by this cause, but does not directly result from it.  See 'Help:Modeling causes' for examples and discussion."
+    },
+    "signatory": {
+        "ID": "P1891",
+        "Description": "person, country, or organization that has signed an official document (use P50 for author)"
+    },
+    "medical condition": {
+        "ID": "P1050",
+        "Description": "any state relevant to the health of an organism, including diseases and positive conditions"
+    },
+    "unmarried partner": {
+        "ID": "P451",
+        "Description": "someone with whom the person is in a relationship without being married. Use \"spouse\" (P26) for married couples"
+    },
+    "interested in": {
+        "ID": "P2650",
+        "Description": "item of special or vested interest to this person or organisation"
+    },
+    "has works in the collection": {
+        "ID": "P6379",
+        "Description": "collection that has works of this person or organisation (use archives at [P485] for archives)"
+    },
+    "family": {
+        "ID": "P53",
+        "Description": "family, including dynasty and nobility houses. Not family name (use P734 for family name)."
+    },
+    "father": {
+        "ID": "P22",
+        "Description": "male parent of the subject. For stepfather, use \"stepparent\" (P3448)"
+    },
+    "coat of arms": {
+        "ID": "P237",
+        "Description": "subject's coat of arms"
+    },
+    "position held": {
+        "ID": "P39",
+        "Description": "subject currently or formerly holds the object position or public office"
+    },
+    "industry": {
+        "ID": "P452",
+        "Description": "specific industry of company or organization"
+    },
+    "depicted by": {
+        "ID": "P1299",
+        "Description": "object depicting this subject (object being creative works such as books, films, paintings)"
+    },
+    "depicts": {
+        "ID": "P180",
+        "Description": "entity visually depicted in an image, literarily described in a work, or otherwise incorporated into an audiovisual or other medium; see also P921,  'main subject'"
+    },
+    "noble title": {
+        "ID": "P97",
+        "Description": "titles held by the person"
+    },
+    "sibling": {
+        "ID": "P3373",
+        "Description": "the subject and the object have at least one common parent (brother, sister, etc. including half-siblings); use \"relative\" (P1038) for siblings-in-law (brother-in-law, sister-in-law, etc.) and step-siblings (step-brothers, step-sisters, etc.)"
+    },
+    "sponsor": {
+        "ID": "P859",
+        "Description": "organization or individual that sponsors this item"
+    },
+    "mother": {
+        "ID": "P25",
+        "Description": "female parent of the subject. For stepmother, use \"stepparent\" (P3448)"
+    },
+    "part of the series": {
+        "ID": "P179",
+        "Description": "series which contains the subject"
+    },
+    "item operated": {
+        "ID": "P121",
+        "Description": "equipment, installation or service operated by the subject"
+    },
+    "applies to part": {
+        "ID": "P518",
+        "Description": "part, aspect, or form of the item to which the claim applies"
+    },
+    "backup or reserve team or crew": {
+        "ID": "P3015",
+        "Description": "team or crew that is kept ready to act as reserve"
+    },
+    "vessel": {
+        "ID": "P1876",
+        "Description": "vessel involved in this mission, navigation or event"
+    },
+    "astronaut mission": {
+        "ID": "P450",
+        "Description": "space mission that the subject is or has been a member of (do not include future missions)"
+    },
+    "edition or translation of": {
+        "ID": "P629",
+        "Description": "is an edition or translation of this entity"
+    },
+    "original language of film or TV show": {
+        "ID": "P364",
+        "Description": "language in which a film or a performance work was originally created. Deprecated for written works and songs; use P407 (\"language of work or name\") instead."
+    },
+    "crew member": {
+        "ID": "P1029",
+        "Description": "person that participated operating or serving aboard this vehicle"
+    },
+    "ratified by": {
+        "ID": "P1891",
+        "Description": "person, country, or organization that has signed an official document (use P50 for author)"
+    },
+    "child astronomical body": {
+        "ID": "P398",
+        "Description": "minor body that belongs to the item"
+    },
+    "occupation": {
+        "ID": "P106",
+        "Description": "occupation of a person; see also \"field of work\" (Property:P101), \"position held\" (Property:P39)"
+    },
+    "members have occupation": {
+        "ID": "P3989",
+        "Description": "some or all members of this group share the occupation"
+    },
+    "movement": {
+        "ID": "P135",
+        "Description": "literary, artistic, scientific or philosophical movement or scene associated with this person or work. For political ideologies use P1142."
+    },
+    "active ingredient in": {
+        "ID": "P3780",
+        "Description": "is part of and forms biologically active component. Inverse of \"has active ingredient\""
+    },
+    "has part(s) of the class": {
+        "ID": "P2670",
+        "Description": "the subject has one or more parts of the object class"
+    },
+    "theorized by": {
+        "ID": "P8403",
+        "Description": "subject who suggested or proposed this concept or immaterial invention"
+    },
+    "country for sport": {
+        "ID": "P1532",
+        "Description": "country a person or a team represents when playing a sport"
+    },
+    "league or competition": {
+        "ID": "P118",
+        "Description": "league or competition in which team or player has played, or in which an event occurs"
+    },
+    "exclave of": {
+        "ID": "P500",
+        "Description": "territory is legally or politically attached to a main territory with which it is not physically contiguous because of surrounding alien territory. It may also be an enclave."
+    },
+    "operating system": {
+        "ID": "P306",
+        "Description": "operating system (OS) on which a software works or the OS installed on hardware"
+    },
+    "platform": {
+        "ID": "P400",
+        "Description": "platform for which a work was developed or released, or the specific platform version of a software product"
+    },
+    "era name": {
+        "ID": "P6902",
+        "Description": "era name for rulers in East Asia"
+    },
+    "composer": {
+        "ID": "P86",
+        "Description": "person(s) who wrote the music [for lyricist, use \"lyrics by\" (P676)]"
+    },
+    "derivative work": {
+        "ID": "P4969",
+        "Description": "new work of art (film, book, software, etc.) derived from major part of this work"
+    },
+    "standards body": {
+        "ID": "P1462",
+        "Description": "organisation that published or maintains the standard governing an item"
+    },
+    "performer": {
+        "ID": "P175",
+        "Description": "actor, musician, band or other performer associated with this role or musical work"
+    },
+    "cast member": {
+        "ID": "P161",
+        "Description": "actor in the subject production [use \"character role\" (P453) and/or \"name of the character role\" (P4633) as qualifiers] [use \"voice actor\" (P725) for voice-only role] - [use \"recorded participant\" (P11108) for non-fiction productions]"
+    },
+    "target": {
+        "ID": "P2360",
+        "Description": "this work, product, object or event is intended for, or has been designed to that person or group of people, animals, plants, etc"
+    },
+    "produced by": {
+        "ID": "P162",
+        "Description": "person(s) who produced the film, musical work, theatrical production, etc. (for film, this does not include executive producers, associate producers, etc.) [for production company, use P272, video games - use P178]"
+    },
+    "conferred by": {
+        "ID": "P1027",
+        "Description": "person or organization who grants an award, certification, grant, or role"
+    },
+    "present in work": {
+        "ID": "P1441",
+        "Description": "this (fictional or fictionalized) entity, place, or person appears in that work as part of the narration (use P2860 for works citing other works, P361/P1433 for works being part of other works, P1343 for entities described in non-fictional accounts)"
+    },
+    "producer": {
+        "ID": "P162",
+        "Description": "person(s) who produced the film, musical work, theatrical production, etc. (for film, this does not include executive producers, associate producers, etc.) [for production company, use P272, video games - use P178]"
+    },
+    "place served by transport hub": {
+        "ID": "P931",
+        "Description": "territorial entity or entities served by this transport hub (airport, train station, etc.)"
+    },
+    "central bank": {
+        "ID": "P1304",
+        "Description": "country's central bank"
+    },
+    "has written for": {
+        "ID": "P6872",
+        "Description": "publication an author has contributed to"
+    },
+    "head of state": {
+        "ID": "P35",
+        "Description": "official with the highest formal authority in a country/state"
+    },
+    "editor": {
+        "ID": "P98",
+        "Description": "person who checks and corrects a work (such as a book, newspaper, academic journal, etc.) to comply with a rules of certain genre. Also applies to person who establishes the text of an ancient written work or manuscript."
+    },
+    "board member": {
+        "ID": "P3320",
+        "Description": "member(s) of the board for the organization"
+    },
+    "chief executive officer": {
+        "ID": "P169",
+        "Description": "highest-ranking corporate officer appointed as the CEO within an organization"
+    },
+    "currency": {
+        "ID": "P38",
+        "Description": "currency used by item"
+    },
+    "partner in business or sport": {
+        "ID": "P1327",
+        "Description": "professional collaborator"
+    },
+    "in opposition to": {
+        "ID": "P5004",
+        "Description": "object of a social action"
+    },
+    "set in period": {
+        "ID": "P2408",
+        "Description": "historical, contemporary, or future period, year, century or day the work or genre is set in or event featured in the story of the work"
+    },
+    "product or material produced": {
+        "ID": "P1056",
+        "Description": "material or product produced by an organization, industry, facility, or process"
+    },
+    "top-level Internet domain": {
+        "ID": "P78",
+        "Description": "Internet domain name system top-level code"
+    },
+    "prerequisite": {
+        "ID": "P4967",
+        "Description": "prior event or achievement that a person or team needs to complete before joining or obtaining the item topic, e.g. a qualifying round of a sports event, a lower-level course in an educational program, or a lower level of a professional qualification"
+    },
+    "next lower rank": {
+        "ID": "P3729",
+        "Description": "lower rank or level in a ranked hierarchy like sport league, military ranks. If there are several possible, list each one and qualify with \"criterion used\" (P1013), avoid using ranks and date qualifiers. For sports leagues/taxa, use specific properties instead."
+    },
+    "merged into": {
+        "ID": "P7888",
+        "Description": "the subject was dissolved and merged into the object, that existed previously"
+    },
+    "designed by": {
+        "ID": "P287",
+        "Description": "person or organization which designed the object"
+    },
+    "home venue": {
+        "ID": "P115",
+        "Description": "home stadium or venue of a sports team or applicable performing arts organization"
+    },
+    "enemy": {
+        "ID": "P7047",
+        "Description": "opponent character or group of this fictive character or group"
+    },
+    "commemorates": {
+        "ID": "P547",
+        "Description": "what the place, monument, memorial, or holiday, commemorates"
+    },
+    "given name version for other gender": {
+        "ID": "P1560",
+        "Description": "equivalent name (with respect to the meaning of the name) in the same language: female version of a male first name, male version of a female first name. Add primarily the closest matching one"
+    },
+    "media franchise": {
+        "ID": "P8345",
+        "Description": "this creative work belongs to this media franchise"
+    },
+    "country of registry": {
+        "ID": "P8047",
+        "Description": "country where a ship is or has been registered"
+    },
+    "territory overlaps": {
+        "ID": "P3179",
+        "Description": "part or all of the area associated with (this) entity overlaps part or all of the area associated with that entity"
+    },
+    "director": {
+        "ID": "P57",
+        "Description": "director(s) of film, TV-series, stageplay, video game or similar"
+    },
+    "designated as terrorist by": {
+        "ID": "P3461",
+        "Description": "country or organization that has officially designated a given group as a terrorist organization (e.g. for India, listed on http://mha.nic.in/BO )"
+    },
+    "party chief representative": {
+        "ID": "P210",
+        "Description": "chief representative of a party in an institution or an administrative unit (use qualifier to identify the party)"
+    },
+    "chairperson": {
+        "ID": "P488",
+        "Description": "presiding member of an organization, group or body"
+    },
+    "voice actor": {
+        "ID": "P725",
+        "Description": "performer of a spoken role in a creative work such as animation, video game, radio drama, or dubbing over [use \"character role\" (P453) as qualifier] [use \"cast member\" (P161) for live acting]"
+    },
+    "military or police rank": {
+        "ID": "P410",
+        "Description": "military or police rank achieved by a person (should usually have a \"start time\" qualifier), or military or police rank associated with a position"
+    },
+    "possible treatment": {
+        "ID": "P924",
+        "Description": "health treatment used to resolve or ameliorate a medical condition"
+    },
+    "office held by head of government": {
+        "ID": "P1313",
+        "Description": "political office that is fulfilled by the head of the government of this item"
+    },
+    "filming location": {
+        "ID": "P915",
+        "Description": "actual place where this scene/film was shot. For the setting, use \"narrative location\" (P840)"
+    },
+    "described by source": {
+        "ID": "P1343",
+        "Description": "work where this item is described"
+    },
+    "distribution format": {
+        "ID": "P437",
+        "Description": "method (or type) of distribution for the subject"
+    },
+    "member of political party": {
+        "ID": "P102",
+        "Description": "the political party of which a person is or has been a member or otherwise affiliated"
+    },
+    "located on street": {
+        "ID": "P669",
+        "Description": "street, road, or square, where the item is located. To add the number, use Property:P670 \"house number\" as qualifier. Use property P6375 \"street address\", if there is no item for the street"
+    },
+    "uses capitalization for": {
+        "ID": "P6106",
+        "Description": "lexical classes and subclasses of words as well as other uses in the language where the first letter is written as a capital letter"
+    },
+    "political ideology": {
+        "ID": "P1142",
+        "Description": "political ideology of an organization or person or of a work (such as a newspaper)"
+    },
+    "valid in place": {
+        "ID": "P3005",
+        "Description": "place where a statement is valid"
+    },
+    "head of government": {
+        "ID": "P6",
+        "Description": "head of the executive power of this town, city, municipality, state, country, or other governmental body"
+    },
+    "item disputed by": {
+        "ID": "P7378",
+        "Description": "concept described by the item is criticized by other item(s)"
+    },
+    "has goal": {
+        "ID": "P3712",
+        "Description": "desired result or outcome"
+    },
+    "significant person": {
+        "ID": "P3342",
+        "Description": "person linked to the item in any possible way"
+    },
+    "studied by": {
+        "ID": "P2579",
+        "Description": "subject is studied by this science or domain"
+    },
+    "record label": {
+        "ID": "P264",
+        "Description": "brand and trademark associated with the marketing of subject music recordings and music videos"
+    },
+    "ancestral home": {
+        "ID": "P66",
+        "Description": "place of origin for ancestors of subject"
+    },
+    "start point": {
+        "ID": "P1427",
+        "Description": "starting place of this journey, flight, voyage, trek, migration etc."
+    },
+    "destination point": {
+        "ID": "P1444",
+        "Description": "destination for this route (journey, flight, sailing, exploration, migration, etc.)"
+    },
+    "via": {
+        "ID": "P214",
+        "Description": "identifier for the Virtual International Authority File database [format: up to 22 digits]; please note: VIAF is a cluster, the ID can include multiple items"
+    },
+    "has seal, badge, or sigil": {
+        "ID": "P418",
+        "Description": "links to the item for the subject's seal"
+    },
+    "stepparent": {
+        "ID": "P3448",
+        "Description": "subject has the object as their stepparent"
+    },
+    "significant place": {
+        "ID": "P7153",
+        "Description": "significant or notable places associated with the subject"
+    },
+    "has natural reservoir": {
+        "ID": "P1605",
+        "Description": "host species for the pathogen in which it is endemic"
+    },
+    "located in the statistical territorial entity": {
+        "ID": "P8138",
+        "Description": "statistical territorial entity in which a place is located or is part of. If a municipality or county is split into or part of several regions: add several values"
+    },
+    "crosses": {
+        "ID": "P177",
+        "Description": "obstacle (body of water, road, railway...) which this bridge (ferry, ford) crosses over or this tunnel goes under"
+    },
+    "participant in": {
+        "ID": "P1344",
+        "Description": "event in which a person or organization was/is a participant; inverse of P710 or P1923"
+    },
+    "anatomical location": {
+        "ID": "P927",
+        "Description": "where in the body or cell does this feature or condition lie or happen"
+    },
+    "patron saint": {
+        "ID": "P417",
+        "Description": "patron saint adopted by the subject"
+    },
+    "music created for": {
+        "ID": "P9899",
+        "Description": "a work, event, etc. for which a musical composition was created (e.g., a play for which incidental music was composed; a ballet for which ballet music was written; a film for which motion picture music was created)"
+    },
+    "invasive to": {
+        "ID": "P5588",
+        "Description": "region which a taxon is not endemic to where the taxon has a tendency to spread to a degree believed to cause damage to the environment, human economy or human health"
+    },
+    "location of creation": {
+        "ID": "P1071",
+        "Description": "place where the item was conceived or made; where applicable, location of final assembly"
+    },
+    "collection": {
+        "ID": "P195",
+        "Description": "art, museum, archival, or bibliographic collection of which the subject is part"
+    },
+    "adjacent building": {
+        "ID": "P3032",
+        "Description": "building adjacent to the item"
+    },
+    "public holiday": {
+        "ID": "P832",
+        "Description": "official public holiday that occurs in this place in its honor, usually a non-working day"
+    },
+    "basic form of government": {
+        "ID": "P122",
+        "Description": "subject's government"
+    },
+    "coextensive with": {
+        "ID": "P3403",
+        "Description": "this item has the same boundary as the target item; area associated with (this) entity is identical with the area associated with that entity"
+    },
+    "dedicated to": {
+        "ID": "P825",
+        "Description": "person or organization to whom the subject was dedicated"
+    },
+    "candidacy in election": {
+        "ID": "P3602",
+        "Description": "election where the subject is a candidate"
+    },
+    "game mode": {
+        "ID": "P404",
+        "Description": "video game's available playing mode(s)"
+    },
+    "academic degree": {
+        "ID": "P512",
+        "Description": "academic degree that the person holds"
+    },
+    "place of burial": {
+        "ID": "P119",
+        "Description": "location of grave, resting place, place of ash-scattering, etc. (e.g., town/city or cemetery) for a person or animal. There may be several places: e.g., re-burials, parts of body buried separately."
+    },
+    "foods traditionally associated": {
+        "ID": "P868",
+        "Description": "foods associated with an event, place, or people"
+    },
+    "successful candidate": {
+        "ID": "P991",
+        "Description": "person(s) or political organization(s) elected after the election"
+    },
+    "position held by head of the organization": {
+        "ID": "P2388",
+        "Description": "position of the head of this item"
+    },
+    "godparent": {
+        "ID": "P1290",
+        "Description": "person who is the godparent of a given person"
+    },
+    "broadcast by": {
+        "ID": "P3301",
+        "Description": "channel, network, website or service that broadcast this item over radio, television or the Internet"
+    },
+    "offers view on": {
+        "ID": "P3173",
+        "Description": "things, places this place offers views on"
+    },
+    "sports season of league or competition": {
+        "ID": "P3450",
+        "Description": "property that shows the competition of which the item is a season. Use P5138 for \"season of club or team\"."
+    },
+    "inflows": {
+        "ID": "P200",
+        "Description": "major inflow sources — rivers, aquifers, glacial runoff, etc. Some terms may not be place names, e.g. none"
+    },
+    "culture": {
+        "ID": "P172",
+        "Description": "subject's ethnicity (consensus is that a VERY high standard of proof is needed for this field to be used. In general this means 1) the subject claims it themselves, or 2) it is widely agreed on by scholars, or 3) is fictional and portrayed as such)"
+    },
+    "cause of death": {
+        "ID": "P509",
+        "Description": "underlying or immediate cause of death.  Underlying cause (e.g. car accident, stomach cancer) preferred. Use 'manner of death' (P1196) for broadest category, e.g. natural causes, accident, homicide, suicide"
+    },
+    "highest point": {
+        "ID": "P610",
+        "Description": "point with highest elevation in a region or path"
+    },
+    "adjacent station": {
+        "ID": "P197",
+        "Description": "the stations next to this station, sharing the same line(s)"
+    },
+    "day of week": {
+        "ID": "P2894",
+        "Description": "day of the week on which this item occurs, applies to or is valid"
+    },
+    "structure replaced by": {
+        "ID": "P167",
+        "Description": "the item which replaced this building or structure, at the same geographic location"
+    },
+    "member of sports team": {
+        "ID": "P54",
+        "Description": "sports teams or clubs that the subject represents or represented"
+    },
+    "feast day": {
+        "ID": "P841",
+        "Description": "saint's principal feast day"
+    },
+    "position holder": {
+        "ID": "P1308",
+        "Description": "persons who hold and/or held the position"
+    },
+    "location of discovery": {
+        "ID": "P189",
+        "Description": "where the item was located when discovered"
+    },
+    "named by": {
+        "ID": "P748",
+        "Description": "who appointed the person to the office, can be used as a qualifier"
+    },
+    "convicted of": {
+        "ID": "P1399",
+        "Description": "crime a person was convicted of"
+    },
+    "relative": {
+        "ID": "P1038",
+        "Description": "family member (qualify with \"kinship to subject\", P1039; for direct family member please use specific property)"
+    },
+    "diocese": {
+        "ID": "P708",
+        "Description": "administrative division of the church to which the element belongs; use P5607 for other types of ecclesiastical territorial entities"
+    },
+    "origin of the watercourse": {
+        "ID": "P885",
+        "Description": "main source of a river, stream or lake"
+    },
+    "afflicts": {
+        "ID": "P689",
+        "Description": "type of organism which a condition or disease afflicts (for an organ affected by a condition, use P927)"
+    },
+    "has boundary": {
+        "ID": "P4777",
+        "Description": "element that's on the two dimensional border that surrounds the subject; the limit of an entity"
+    },
+    "instrument": {
+        "ID": "P1303",
+        "Description": "musical instrument that a person plays or teaches or used in a music occupation"
+    },
+    "natural product of taxon": {
+        "ID": "P1582",
+        "Description": "links a natural product with its source (animal, plant, fungal, algal, etc.)"
+    },
+    "candidate": {
+        "ID": "P726",
+        "Description": "person or party that is an option for an office in this election"
+    },
+    "lake on watercourse": {
+        "ID": "P469",
+        "Description": "lake or reservoir through which the river or stream flows"
+    },
+    "terminus location": {
+        "ID": "P609",
+        "Description": "location of the terminus of a linear feature"
+    },
+    "production statistics": {
+        "ID": "P2746",
+        "Description": "amount of a certain good produced in/by the item"
+    },
+    "primary destinations": {
+        "ID": "P1302",
+        "Description": "major towns and cities that a road serves"
+    },
+    "member of the crew of": {
+        "ID": "P5096",
+        "Description": "person who has been a member of a crew associated with the vessel or spacecraft. For spacecraft, inverse of crew member (P1029), backup or reserve team or crew (P3015)"
+    },
+    "flag": {
+        "ID": "P163",
+        "Description": "subject's flag"
+    },
+    "has contributing factor": {
+        "ID": "P1479",
+        "Description": "thing that significantly influenced, but did not directly cause, this outcome or effect.  Used in conjunction with 'has cause' and 'has immediate cause'.  See '[[Help:Modeling causes]]'."
+    },
+    "religious order": {
+        "ID": "P611",
+        "Description": "order of monks or nuns to which an individual or religious house belongs"
+    },
+    "raw material processed": {
+        "ID": "P10672",
+        "Description": "raw or intermediate material, or a natural resource converted or consumed by a factory or industrial process, to manufacture a product, or to deliver energy (not to be confused with P186 that is used with products)"
+    },
+    "commanded by": {
+        "ID": "P4791",
+        "Description": "commander of a military unit/army/security service, operation, etc."
+    },
+    "connecting line": {
+        "ID": "P81",
+        "Description": "railway line(s) subject is directly connected to"
+    },
+    "mouth of the watercourse": {
+        "ID": "P403",
+        "Description": "the body of water to which the watercourse drains"
+    },
+    "occupant": {
+        "ID": "P466",
+        "Description": "person or organization occupying property"
+    },
+    "commander of (DEPRECATED)": {
+        "ID": "P598",
+        "Description": "for persons who are notable as commanding officers, the units they commanded"
+    },
+    "cognomen": {
+        "ID": "P2365",
+        "Description": "standard part of the name of a Roman (and related cultures), link to items about specific Roman cognomen only"
+    },
+    "perpetrator": {
+        "ID": "P8031",
+        "Description": "person or organization who carried out this harmful, illegal, or immoral act"
+    },
+    "outflows": {
+        "ID": "P201",
+        "Description": "rivers and other outflows waterway names. If evaporation or seepage are notable outflows, they may be included. Some terms may not be place names, e.g. evaporation"
+    },
+    "historical region": {
+        "ID": "P6885",
+        "Description": "geographic area which at some point in time had a cultural, ethnic, linguistic or political basis, regardless of present-day borders"
+    },
+    "main food source": {
+        "ID": "P1034",
+        "Description": "species, genus or family that an organism depends on for nutrition"
+    },
+    "contains the statistical territorial entity": {
+        "ID": "P10888",
+        "Description": "(list of) statistical territorial entities which are direct subdivisions of another statistical or administrative territorial entity"
+    },
+    "place of detention": {
+        "ID": "P2632",
+        "Description": "place where this person is or was detained"
+    },
+    "sidekick of": {
+        "ID": "P2546",
+        "Description": "close companion of a fictional character"
+    },
+    "brand": {
+        "ID": "P1716",
+        "Description": "commercial brand associated with the item"
+    },
+    "executive producer": {
+        "ID": "P1431",
+        "Description": "executive producer of a movie, TV show, or other piece of media or entertainment"
+    },
+    "penalty": {
+        "ID": "P1596",
+        "Description": "penalty imposed by an authority"
+    },
+    "legal form": {
+        "ID": "P1454",
+        "Description": "legal form of an entity"
+    },
+    "official residence": {
+        "ID": "P263",
+        "Description": "the residence at which heads of government and other senior figures officially reside"
+    },
+    "illustrator": {
+        "ID": "P110",
+        "Description": "person drawing the pictures or taking the photographs in a book or similar work"
+    },
+    "production company": {
+        "ID": "P272",
+        "Description": "company that produced this film, audio or performing arts work"
+    },
+    "‎appeals to": {
+        "ID": "P12452",
+        "Description": "court or other body that hears appeals from subject's decisions"
+    },
+    "substitute/deputy/replacement of office/officeholder": {
+        "ID": "P2098",
+        "Description": "function that serves as deputy/replacement of this function/office (scope/conditions vary depending on office)"
+    },
+    "compatible with": {
+        "ID": "P8956",
+        "Description": "this work, product, object or standard can interact with another work, product, object or standard"
+    },
+    "form of creative work": {
+        "ID": "P7937",
+        "Description": "structure of a creative work"
+    },
+    "from narrative universe": {
+        "ID": "P1080",
+        "Description": "subject's fictional entity is in the object narrative. See also P1441 (present in work) and P1445 (fictional universe described in)"
+    },
+    "first appearance": {
+        "ID": "P4584",
+        "Description": "work in which a fictional/mythical character or entity first appeared"
+    },
+    "online service": {
+        "ID": "P2361",
+        "Description": "online service or online service provider tied to an item"
+    },
+    "victim(s)": {
+        "ID": "P8032",
+        "Description": "person(s) who were harmed from an act or event"
+    },
+    "film crew member": {
+        "ID": "P3092",
+        "Description": "member of the crew creating an audiovisual work, used for miscellaneous roles qualified with the job title when no specific property exists. Don't use if such a property is available: notably for cast member (P161), director (P57), etc."
+    },
+    "film editor": {
+        "ID": "P1040",
+        "Description": "person who works with the raw footage, selecting shots and combining them into sequences to create a finished motion picture"
+    },
+    "location of first performance": {
+        "ID": "P4647",
+        "Description": "location where a work was first debuted, performed or broadcasted"
+    },
+    "fictional universe described in": {
+        "ID": "P1445",
+        "Description": "to link a fictional universe with a work that describes it: <universe> \"described in the work:\" <work>"
+    },
+    "manner of death": {
+        "ID": "P1196",
+        "Description": "general circumstances of a person's death; e.g. natural causes, accident, suicide, homicide, etc.  Use 'cause of death' (P509) for the specific physiological mechanism, e.g. heart attack, trauma, pneumonia etc."
+    },
+    "powered by": {
+        "ID": "P516",
+        "Description": "equipment or engine used by the subject to convert a source or energy into mechanical energy"
+    },
+    "funder": {
+        "ID": "P1951",
+        "Description": "individual or organization which invests money in the item for the purpose of obtaining financial return on their investment"
+    },
+    "port of registry": {
+        "ID": "P532",
+        "Description": "ship's port of registry. This is generally painted on the ship's stern (for the \"home port\", see Property:P504)"
+    },
+    "appointed by": {
+        "ID": "P748",
+        "Description": "who appointed the person to the office, can be used as a qualifier"
+    },
+    "central bank/issuer": {
+        "ID": "P562",
+        "Description": "central bank or other issuing authority for the currency"
+    },
+    "killed by": {
+        "ID": "P157",
+        "Description": "person or organization who killed the subject"
+    },
+    "character designer": {
+        "ID": "P8670",
+        "Description": "person in charge of developing the style and concept of a character in a video game, anime or other creative work"
+    },
+    "motto": {
+        "ID": "P1546",
+        "Description": "description of the motto of the subject"
+    },
+    "lyricist": {
+        "ID": "P676",
+        "Description": "author of song lyrics"
+    },
+    "shipping port": {
+        "ID": "P504",
+        "Description": "shipping port of the vessel (if different from \"ship registry\"): For civilian ships, the primary port from which the ship operates. Port of registry →P532 should be listed in \"Ship registry\". For warships, this will be the ship's assigned naval base"
+    },
+    "political coalition": {
+        "ID": "P5832",
+        "Description": "agreement for cooperation between different political parties"
+    },
+    "drug or therapy used for treatment": {
+        "ID": "P2176",
+        "Description": "drug, procedure, or therapy that can be used to treat a medical condition"
+    },
+    "damaged": {
+        "ID": "P3081",
+        "Description": "physical items damaged by this event"
+    },
+    "defendant": {
+        "ID": "P1591",
+        "Description": "person or organization accused at a trial"
+    },
+    "vessel class": {
+        "ID": "P289",
+        "Description": "series of vessels or other watercraft built to the same design of which this vessel is a member"
+    },
+    "majority opinion by": {
+        "ID": "P5826",
+        "Description": "judicial opinion agreed to by more than half of the members of a court"
+    },
+    "military unit": {
+        "ID": "P7779",
+        "Description": "smallest military unit that a person is/was in"
+    },
+    "permanent resident of": {
+        "ID": "P5389",
+        "Description": "country or region where a person has the legal status of permanent resident"
+    },
+    "winner": {
+        "ID": "P1346",
+        "Description": "winner of a competition or similar event, not to be used for awards (instead use \"award received\" (P166) on awardee's item, possibly qualified with \"for work\" (P1686)) or for wars or battles"
+    },
+    "armament": {
+        "ID": "P520",
+        "Description": "equippable weapon item for the subject"
+    },
+    "takeoff and landing capability": {
+        "ID": "P1956",
+        "Description": "type of takeoff and landing the aircraft is designed to operate"
+    },
+    "director of photography": {
+        "ID": "P344",
+        "Description": "person responsible for the framing, lighting, and filtration of the subject work"
+    },
+    "maintained by WikiProject": {
+        "ID": "P6104",
+        "Description": "WikiProject that maintains this property, item, or linked pages. If the WikiProject is hosted outside of Wikidata, define the scope using the qualifier \"of (P642)\""
+    },
+    "worn by": {
+        "ID": "P7376",
+        "Description": "person who wears or wore a garment or object"
+    },
+    "handled, mitigated, or managed by": {
+        "ID": "P11738",
+        "Description": "approach or method that can be used to address an issue or problem"
+    },
+    "nominated for": {
+        "ID": "P1411",
+        "Description": "award nomination received by a person, organisation or creative work (inspired from \"award received\" (Property:P166))"
+    },
+    "cause of destruction": {
+        "ID": "P770",
+        "Description": "item which caused the destruction of the subject item"
+    },
+    "after a work by": {
+        "ID": "P1877",
+        "Description": "artist whose work strongly inspired / was copied in this item"
+    },
+    "general secretary": {
+        "ID": "P3975",
+        "Description": "leader of a political or international organization, sometimes below the chairperson (P488)"
+    },
+    "has cabinet": {
+        "ID": "P12443",
+        "Description": "value is the advisory committee to the item's head of state"
+    },
+    "home world": {
+        "ID": "P1165",
+        "Description": "home planet or natural satellite for a fictional character or species"
+    },
+    "located on astronomical body": {
+        "ID": "P376",
+        "Description": "single astronomical body on which features or places are situated"
+    },
+    "host": {
+        "ID": "P371",
+        "Description": "main role in presenting a radio or television program or a performing arts show"
+    },
+    "copyright status": {
+        "ID": "P6216",
+        "Description": "copyright status for intellectual creations like works of art, publications, software, etc."
+    },
+    "located in protected area": {
+        "ID": "P3018",
+        "Description": "protected area where a place or geographical feature is physically located"
+    },
+    "source of energy": {
+        "ID": "P618",
+        "Description": "describes the source of energy an animated object (machine or animal) uses"
+    },
+    "greater than": {
+        "ID": "P5135",
+        "Description": "instances of the item have a greater value than corresponding instances of the object, for the given measure"
+    },
+    "cites work": {
+        "ID": "P2860",
+        "Description": "citation from one creative or scholarly work to another"
+    },
+    "space launch vehicle": {
+        "ID": "P375",
+        "Description": "type of rocket or other vehicle for launching subject payload into outer space"
+    },
+    "facilitates flow of": {
+        "ID": "P10228",
+        "Description": "the cargo/substrate actively transported or passively channeled by a protein"
+    },
+    "terminus": {
+        "ID": "P5051",
+        "Description": "qualifier for \"adjacent station\" (P197) to indicate the terminal station(s) of a transportation line or service in that direction"
+    },
+    "author of foreword": {
+        "ID": "P2679",
+        "Description": "person who wrote the preface, foreword, or introduction of the book but who isn't an author of the rest of the book"
+    },
+    "motif represents": {
+        "ID": "P6875",
+        "Description": "object or concept from which this motif is derived, or which it represents"
+    },
+    "represented by": {
+        "ID": "P1875",
+        "Description": "person or agency that represents or manages the subject"
+    },
+    "translator": {
+        "ID": "P655",
+        "Description": "agent who adapts any kind of written text from one language to another"
+    },
+    "represents": {
+        "ID": "P180",
+        "Description": "entity visually depicted in an image, literarily described in a work, or otherwise incorporated into an audiovisual or other medium; see also P921,  'main subject'"
+    },
+    "taxonomic type": {
+        "ID": "P427",
+        "Description": "type genus or species: [in zoology:] nominal genus or species that is the name-bearing type of this nominal family or genus (or family-group ranked taxon or subgenus); type specimen that is the name-bearing type of this nominal species or subspecies"
+    },
+    "set during recurring event": {
+        "ID": "P9215",
+        "Description": "recurring event (e.g. season, month, holiday) during which this fictional work is set"
+    },
+    "has basionym": {
+        "ID": "P566",
+        "Description": "the legitimate, previously published name on which a new combination or name at new rank is based"
+    },
+    "architect": {
+        "ID": "P84",
+        "Description": "person or architectural firm responsible for designing this building"
+    },
+    "month of the year": {
+        "ID": "P2922",
+        "Description": "month of the year during which this item occurs, applies to or is valid in"
+    },
+    "temporal range start": {
+        "ID": "P523",
+        "Description": "the start of a process or appearance of a life form or geological unit relative to the geologic time scale"
+    },
+    "IUCN conservation status": {
+        "ID": "P141",
+        "Description": "conservation status assigned by the International Union for Conservation of Nature"
+    },
+    "amended by": {
+        "ID": "P2567",
+        "Description": "document is amended by specified other document"
+    },
+    "drainage basin": {
+        "ID": "P4614",
+        "Description": "area where precipitation collects and drains off into a common outlet, such as into a river, bay, or other body of water"
+    },
+    "protonym of": {
+        "ID": "P12765",
+        "Description": "taxon item of which this taxon name is a protonym (original name, for zoological taxa) - inverse property of original combination"
+    },
+    "musical conductor": {
+        "ID": "P3300",
+        "Description": "the person who directs a musical group, orchestra or chorus"
+    },
+    "worshipped by": {
+        "ID": "P1049",
+        "Description": "religion or group/civilization that worships a given deity"
+    },
+    "dam": {
+        "ID": "P4792",
+        "Description": "construction impounding this watercourse or creating this reservoir"
+    },
+    "subdivision of this unit": {
+        "ID": "P9059",
+        "Description": "name of subdivision of this unit/currency"
+    },
+    "original combination": {
+        "ID": "P1403",
+        "Description": "for animals: the combination (binomen or trinomen) where the species-group name used in this taxon name was first published"
+    },
+    "heritage designation": {
+        "ID": "P1435",
+        "Description": "heritage designation of a cultural or natural site"
+    },
+    "taxon known by this common name": {
+        "ID": "P13176",
+        "Description": "taxon item of which this common name refers"
+    },
+    "participating team": {
+        "ID": "P1923",
+        "Description": "like 'Participant' (P710) but for teams. For an event like a cycle race or a football match you can use this property to list the teams and P710 to list the individuals (with 'member of sports team' (P54) as a qualifier for the individuals)"
+    },
+    "librettist": {
+        "ID": "P87",
+        "Description": "author of the libretto (words) of an opera, operetta, oratorio or cantata, or of the book of a musical"
+    },
+    "record held": {
+        "ID": "P1000",
+        "Description": "notable record achieved by a person or entity, include qualifiers for dates held"
+    },
+    "measured physical quantity": {
+        "ID": "P111",
+        "Description": "value of a physical property expressed as number multiplied by a unit"
+    },
+    "editor-in-chief": {
+        "ID": "P5769",
+        "Description": "a publication's editorial leader who has final responsibility for its operations and policies and the selection of authors, translators, illustrators, and formats for publishing articles or books in collections or periodical papers"
+    },
+    "head coach": {
+        "ID": "P286",
+        "Description": "on-field manager or head coach of a sports club (not to be confused with a general manager P505, which is not a coaching position) or person"
+    },
+    "items classified": {
+        "ID": "P13359",
+        "Description": "type of items classified by this classification system or act of classification"
+    },
+    "political alignment": {
+        "ID": "P1387",
+        "Description": "political position within the left–right political spectrum"
+    },
+    "repealed by": {
+        "ID": "P2568",
+        "Description": "document is repealed/inactived by specified other document"
+    },
+    "GUI toolkit or framework": {
+        "ID": "P1414",
+        "Description": "framework or toolkit a program uses to display the graphical user interface"
+    },
+    "cell component": {
+        "ID": "P681",
+        "Description": "component of the cell in which this item is present"
+    },
+    "implementation of": {
+        "ID": "P4428",
+        "Description": "implementation of a standard, program, specification or programming language"
+    },
+    "intended public": {
+        "ID": "P2360",
+        "Description": "intended audience or user of this work, product, object, or event"
+    },
+    "demographics of topic": {
+        "ID": "P9241",
+        "Description": "item that deals with demographics of the subject"
+    },
+    "repeals": {
+        "ID": "P3148",
+        "Description": "this document or act repeals that other document or act"
+    },
+    "season ends": {
+        "ID": "P6118",
+        "Description": "to indicate what month of the year a sports season ends"
+    },
+    "economy of topic": {
+        "ID": "P8744",
+        "Description": "item that deals with the economy of the subject"
+    },
+    "diaspora": {
+        "ID": "P3833",
+        "Description": "diaspora that a cultural group belongs to"
+    },
+    "copyright license": {
+        "ID": "P275",
+        "Description": "license under which this copyrighted work is released"
+    },
+    "nominated by": {
+        "ID": "P4353",
+        "Description": "who nominated a person for an office or award; can be used as a qualifier"
+    },
+    "consecrator": {
+        "ID": "P1598",
+        "Description": "bishop who presided as consecrator or co-consecrator of this bishop"
+    },
+    "Carnegie Classification of Institutions of Higher Education": {
+        "ID": "P2643",
+        "Description": "classification of colleges and universities in the United States"
+    },
+    "class of object(s) of occurrence": {
+        "ID": "P12913",
+        "Description": "class that includes the object(s) to which this occurrence (or class of occurrence) occurs or occurred"
+    },
+    "beneficial owner": {
+        "ID": "P12621",
+        "Description": "natural person or persons who ultimately owns or controls a company or organisation"
+    },
+    "laws applied": {
+        "ID": "P3014",
+        "Description": "the constitutional and statutory provisions that were the primary basis for a decision or law"
+    },
+    "sexually homologous with": {
+        "ID": "P4545",
+        "Description": "body part that originates from the same tissue or cell during fetal development in the opposing sex"
+    },
+    "season starts": {
+        "ID": "P4794",
+        "Description": "month or season when sports competition begins"
+    },
+    "position played on team / speciality": {
+        "ID": "P413",
+        "Description": "position or specialism of a player on a team"
+    },
+    "disease transmission process": {
+        "ID": "P1060",
+        "Description": "process by which a pathogen is transmitted, equivalent to \"transmitted by\" in the relation ontology http://purl.obolibrary.org/obo/RO_0002451"
+    },
+    "house publication": {
+        "ID": "P2813",
+        "Description": "media that speaks for an organization or a movement, and that is usually edited by its members"
+    },
+    "has list": {
+        "ID": "P2354",
+        "Description": "Wikimedia list related to this subject"
+    },
+    "incarnation of": {
+        "ID": "P3701",
+        "Description": "incarnation of another religious or supernatural being"
+    },
+    "copyright holder": {
+        "ID": "P3931",
+        "Description": "person or organisation who holds the copyright of a work according to the Berne Convention"
+    },
+    "iconographic symbol": {
+        "ID": "P4185",
+        "Description": "identifying element typically depicted as accompanying or worn by this religious figure, hero, fictional or historical character"
+    },
+    "sexual orientation": {
+        "ID": "P91",
+        "Description": "the sexual orientation of the person relative to their declared gender — use ONLY IF they have stated it themselves, unambiguously, or it has been widely agreed upon by historians after their death"
+    },
+    "copyright representative": {
+        "ID": "P6275",
+        "Description": "person or organisation who represents the copyright for this person or work of art"
+    },
+    "notation": {
+        "ID": "P2534",
+        "Description": "mathematical formula representing a theorem or law"
+    },
+    "statistical leader": {
+        "ID": "P3279",
+        "Description": "leader of a sports tournament in one of statistical qualities (points, assists, rebounds etc.)."
+    },
+    "pendant of": {
+        "ID": "P1639",
+        "Description": "other work in a pair of opposing artworks, such as wedding portraits, commissioned together, but not always"
+    },
+    "general classification of race participants": {
+        "ID": "P2321",
+        "Description": "classification of race participants"
+    },
+    "inspired by": {
+        "ID": "P144",
+        "Description": "the work(s) or inputs used as the basis for subject item; for fictional analog use P1074"
+    },
+    "sports discipline competed in": {
+        "ID": "P2416",
+        "Description": "discipline an athlete competed in within a sport"
+    },
+    "recorded participant": {
+        "ID": "P11108",
+        "Description": "agent taking an active role as a participant in a nonfiction moving image or other recorded work"
+    },
+    "mode of reproduction": {
+        "ID": "P13318",
+        "Description": "ways for living organisms to propagate or produce their offsprings"
+    },
+    "exhibited creator": {
+        "ID": "P10661",
+        "Description": "intellectual or creative entity (person or organization) responsible for the elements exhibited"
+    },
+    "artist files at": {
+        "ID": "P9493",
+        "Description": "institution or collection that holds artist files about the subject"
+    },
+    "statement is subject of": {
+        "ID": "P805",
+        "Description": "(qualifying) item that describes the relation identified in this statement"
+    },
+    "demonym of": {
+        "ID": "P6271",
+        "Description": "item that this sense is a demonym of"
+    },
+    "competition won": {
+        "ID": "P2522",
+        "Description": "competition or sports event won by the subject"
+    },
+    "office contested": {
+        "ID": "P541",
+        "Description": "title of office which election will determine the next holder of"
+    },
+    "name day": {
+        "ID": "P1750",
+        "Description": "day of the year associated with a first/given name. A qualifier should be used to identify the calendar that is being used. Distinguish from \"feast day\" (P:P841)"
+    },
+    "madhhab": {
+        "ID": "P9929",
+        "Description": "Islamic school of thought within Fiqh"
+    },
+    "holds diplomatic passport of": {
+        "ID": "P11747",
+        "Description": "country of the diplomatic passport held by the person"
+    },
+    "coach of sports team": {
+        "ID": "P6087",
+        "Description": "sports club or team for which this person is or was on-field manager or coach"
+    },
+    "competition class": {
+        "ID": "P2094",
+        "Description": "official classification by a regulating body under which the subject (events, teams, participants, or equipment) qualifies for inclusion"
+    },
+    "tournament format": {
+        "ID": "P8127",
+        "Description": "format of a sports tournament"
+    },
+    "anthem": {
+        "ID": "P85",
+        "Description": "subject's official anthem"
+    },
+    "parent club": {
+        "ID": "P831",
+        "Description": "parent club of this team"
+    },
+    "animal breed": {
+        "ID": "P4743",
+        "Description": "subject item belongs to a specific group of domestic animals, generally given by association"
+    },
+    "league level above": {
+        "ID": "P2499",
+        "Description": "the league above this sports league"
+    },
+    "record or record progression": {
+        "ID": "P2869",
+        "Description": "links to item on the record or record progression"
+    },
+    "intangible cultural heritage status": {
+        "ID": "P3259",
+        "Description": "status of an item that is designated as intangible heritage"
+    },
+    "drafted by": {
+        "ID": "P647",
+        "Description": "which team the player was drafted by"
+    },
+    "league level below": {
+        "ID": "P2500",
+        "Description": "the league below this sports league"
+    },
+    "encodes": {
+        "ID": "P688",
+        "Description": "the product of a gene (protein or RNA)"
+    },
+    "kit supplier": {
+        "ID": "P5995",
+        "Description": "official supplier of sports goods to a given sports club, sportsperson or a national sports team"
+    },
+    "qualifies for event": {
+        "ID": "P3085",
+        "Description": "this event qualifies for that event"
+    },
+    "website account on": {
+        "ID": "P553",
+        "Description": "website that the person or organization has an account on (use with P554) Note: only used with reliable source or if the person or organization disclosed it."
+    },
+    "accredited by": {
+        "ID": "P5514",
+        "Description": "optionally use together with \"subject has role\" (P2868)"
+    },
+    "student organization of": {
+        "ID": "P6840",
+        "Description": "the members of this organization (club or society) are students of the target educational institution"
+    },
+    "fabrication method": {
+        "ID": "P2079",
+        "Description": "method, process or technique used to grow, cook, weave, build, assemble, manufacture the item"
+    },
+    "director of archaeological fieldwork": {
+        "ID": "P4345",
+        "Description": "person leading the archaeological or anthropological investigation at a given site"
+    },
+    "takes place in fictional universe": {
+        "ID": "P1434",
+        "Description": "the subject is a work describing a fictional universe, i.e. whose plot occurs in this universe"
+    },
+    "stock exchange": {
+        "ID": "P414",
+        "Description": "exchange on which this company is traded"
+    },
+    "OSI Model layer location": {
+        "ID": "P5805",
+        "Description": "location of a network protocol in one of the OSI Model layers"
+    },
+    "investor": {
+        "ID": "P1951",
+        "Description": "individual or organization which invests money in the item for the purpose of obtaining financial return on their investment"
+    },
+    "genetic association": {
+        "ID": "P2293",
+        "Description": "general link between a disease and the causal genetic entity, if the detailed mechanism is unknown/unavailable"
+    },
+    "engine configuration": {
+        "ID": "P1002",
+        "Description": "configuration of an engine's cylinders"
+    },
+    "organizational divisions": {
+        "ID": "P199",
+        "Description": "organizational divisions of this organization (which are not independent legal entities)"
+    },
+    "molecular function": {
+        "ID": "P680",
+        "Description": "represents gene ontology function annotations"
+    },
+    "instruction set": {
+        "ID": "P1068",
+        "Description": "set of machine code instructions on which a processor architecture is based"
+    },
+    "less than": {
+        "ID": "P5136",
+        "Description": "instances of the item have a lesser value than corresponding instances of the object, for the given measure"
+    },
+    "speaker": {
+        "ID": "P823",
+        "Description": "person who is speaker for this event, ceremony, keynote, presentation or in a literary work"
+    },
+    "type of orbit": {
+        "ID": "P522",
+        "Description": "orbit a satellite has around its central body"
+    },
+    "architectural style": {
+        "ID": "P149",
+        "Description": "architectural style of a structure"
+    },
+    "endianness": {
+        "ID": "P3374",
+        "Description": "order of the bytes that compose a digital word in computer memory"
+    },
+    "contributor to the creative work or subject": {
+        "ID": "P767",
+        "Description": "person or organization that contributed to a subject: co-creator of a creative work or subject"
+    },
+    "therapeutic area": {
+        "ID": "P4044",
+        "Description": "disease area in which a medical intervention is applied"
+    },
+    "programming paradigm": {
+        "ID": "P3966",
+        "Description": "programming paradigm in which a programming language is classified"
+    },
+    "official podcast": {
+        "ID": "P9549",
+        "Description": "official podcast of this person or organization"
+    },
+    "CPU": {
+        "ID": "P880",
+        "Description": "central processing unit found within the subject item"
+    },
+    "guidance system": {
+        "ID": "P624",
+        "Description": "guidance system of a missile"
+    },
+    "monomer of": {
+        "ID": "P4599",
+        "Description": "polymer composed of this monomer subunits"
+    },
+    "prime factor": {
+        "ID": "P5236",
+        "Description": "one of the prime numbers that can be multiplied to give this number"
+    },
+    "chromosome": {
+        "ID": "P1057",
+        "Description": "chromosome on which an entity is localized"
+    },
+    "does not have part": {
+        "ID": "P3113",
+        "Description": "expected part that the item does not have (for qualities, use P6477)"
+    },
+    "tautomer of": {
+        "ID": "P6185",
+        "Description": "target item is a tautomer of this one"
+    },
+    "conjugate base": {
+        "ID": "P4149",
+        "Description": "species formed by losing a proton (H⁺)"
+    },
+    "by-product": {
+        "ID": "P2821",
+        "Description": "product of a chemical or industrial process, of secondary economic value"
+    },
+    "derived from base unit": {
+        "ID": "P12571",
+        "Description": "the base unit(s) that this derived unit is derived from"
+    },
+    "type of variable star": {
+        "ID": "P881",
+        "Description": "type of star"
+    },
+    "depends on software": {
+        "ID": "P1547",
+        "Description": "subject software depends on object software"
+    },
+    "launch contractor": {
+        "ID": "P1079",
+        "Description": "organization contracted to launch the rocket"
+    },
+    "recommended unit of measurement": {
+        "ID": "P8111",
+        "Description": "unit in which a quantity is measured as recommended by a standard (SI, ISO, IEC, etc.)"
+    },
+    "antiparticle": {
+        "ID": "P2152",
+        "Description": "particle with the same rest mass and opposite charges"
+    },
+    "supplement to": {
+        "ID": "P9234",
+        "Description": "subject work or edition updates or otherwise complements the object work or edition"
+    },
+    "conjugate acid": {
+        "ID": "P4147",
+        "Description": "species formed by accepting a proton (H⁺)"
+    },
+    "fictional or mythical analog of": {
+        "ID": "P1074",
+        "Description": "used to link an entity or class of entities appearing in a creative work with the analogous entity or class of entities in the real world"
+    },
+    "calculated from": {
+        "ID": "P4934",
+        "Description": "value of the subject item cannot be measured directly or can be calculated from the following measurands or attributes"
+    },
+    "attested in": {
+        "ID": "P5323",
+        "Description": "document or corpus where the lemma or form of a Lexeme entity, word or name is used, but not described"
+    },
+    "interaction": {
+        "ID": "P517",
+        "Description": "subset of the four fundamental forces (strong (Q11415), electromagnetic (Q849919), weak (Q11418), and gravitation (Q11412) with which a particle interacts"
+    },
+    "expressed in": {
+        "ID": "P5572",
+        "Description": "gene or protein is expressed during a specific condition/cell cycle/process/form"
+    },
+    "polymer of": {
+        "ID": "P4600",
+        "Description": "monomer of which this polymer compose"
+    },
+    "research site": {
+        "ID": "P6153",
+        "Description": "place where this item was researched"
+    },
+    "constellation": {
+        "ID": "P59",
+        "Description": "the area of the celestial sphere of which the subject is a part (from a scientific standpoint, not an astrological one)"
+    },
+    "established from medical condition": {
+        "ID": "P5166",
+        "Description": "cell line or xenograft established from an individual person or animal with a specific medical condition"
+    },
+    "crystal system": {
+        "ID": "P556",
+        "Description": "type of crystal for minerals and/or for crystal compounds"
+    },
+    "is invariant under": {
+        "ID": "P12457",
+        "Description": "subject is unchanged by this process / function / group of transformation"
+    },
+    "hydrated form of": {
+        "ID": "P4770",
+        "Description": "given compound is an anhydrous form of this compound"
+    },
+    "shape": {
+        "ID": "P1419",
+        "Description": "shape of an object"
+    },
+    "decays to": {
+        "ID": "P816",
+        "Description": "what isotope does this radioactive isotope decay to"
+    },
+    "Unicode block": {
+        "ID": "P5522",
+        "Description": "Unicode block that a character or code point is in"
+    },
+    "transport network": {
+        "ID": "P16",
+        "Description": "network the infrastructure is a part of"
+    },
+    "indexed in bibliographic review": {
+        "ID": "P8875",
+        "Description": "bibliographic review(s) and/or database(s) which index this academic journal"
+    },
+    "vaccine for": {
+        "ID": "P1924",
+        "Description": "disease that a vaccine is for"
+    },
+    "airline alliance": {
+        "ID": "P114",
+        "Description": "alliance the airline belongs to"
+    },
+    "rector": {
+        "ID": "P1075",
+        "Description": "senior official in an educational institution."
+    },
+    "airline hub": {
+        "ID": "P113",
+        "Description": "airport that serves as a hub for an airline"
+    },
+    "honorific prefix": {
+        "ID": "P511",
+        "Description": "word or expression used before a name, in addressing or referring to a person"
+    },
+    "school district": {
+        "ID": "P5353",
+        "Description": "school district to which a settlement or other item belongs"
+    },
+    "linguistic typology": {
+        "ID": "P4132",
+        "Description": "classification of languages according to their linguistic trait"
+    },
+    "translation of": {
+        "ID": "P629",
+        "Description": "is an edition or translation of this entity"
+    },
+    "admissible rule in": {
+        "ID": "P2577",
+        "Description": "this logic inference rule is admissible in that logical system"
+    },
+    "agent of action": {
+        "ID": "P12995",
+        "Description": "particular item that initiates this action or class of actions"
+    },
+    "union of": {
+        "ID": "P2738",
+        "Description": "every instance of this class is an instance of exactly one class in that list of classes. Use \"list item\" P11260 as qualifiers to specify the list of classes"
+    },
+    "thesis submitted to": {
+        "ID": "P4101",
+        "Description": "institution to whom a thesis or dissertation is submitted"
+    },
+    "has grammatical mood": {
+        "ID": "P3161",
+        "Description": "language has this grammatical mood/mode for signaling modality"
+    },
+    "possessed by spirit": {
+        "ID": "P4292",
+        "Description": "item which is spiritually possessing this item"
+    },
+    "package management system": {
+        "ID": "P3033",
+        "Description": "package management system used to publish the software"
+    },
+    "funding scheme": {
+        "ID": "P6195",
+        "Description": "is supported under the funding scheme"
+    },
+    "symbolizes": {
+        "ID": "P1268",
+        "Description": "organization, individual, or concept that an entity represents"
+    },
+    "muscle insertion": {
+        "ID": "P3491",
+        "Description": "the anatomic entity to which the end of a muscle is anchored"
+    },
+    "does not use": {
+        "ID": "P11484",
+        "Description": "item or concept not used by the subject but that could have been expected"
+    },
+    "advertises": {
+        "ID": "P6291",
+        "Description": "cause, organization or product targeted by the advertising campaign, character, jingle or slogan"
+    },
+    "location of landing": {
+        "ID": "P1158",
+        "Description": "location where the craft landed"
+    },
+    "has phoneme": {
+        "ID": "P2587",
+        "Description": "the language's phonology includes this sound"
+    },
+    "has immediate cause": {
+        "ID": "P1478",
+        "Description": "nearest, proximate thing that directly resulted in the subject as outcome or effect. Used in conjunction with 'has cause' (i.e. underlying cause) and 'has contributing factor'. See 'Help:Modeling causes'."
+    },
+    "permits": {
+        "ID": "P8738",
+        "Description": "the norm or license permits people to engage in the object"
+    },
+    "language regulatory body": {
+        "ID": "P1018",
+        "Description": "regulatory body of a language"
+    },
+    "has grammatical gender": {
+        "ID": "P5109",
+        "Description": "specific form of noun class system of a language. Use qualifier \"statement is subject of\" (P805) to link to language specific item if present"
+    },
+    "has spin-off": {
+        "ID": "P2512",
+        "Description": "works that are spin-offs of this item"
+    }
+}
