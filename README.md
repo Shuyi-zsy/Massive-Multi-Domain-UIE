@@ -4,6 +4,12 @@ The code, data, and model for paper MMUIE.
 ## Installation
 
 ## Data
+|Dataset|Link|
+|-----|-----|
+|MMUIE|https://huggingface.co/datasets/shuyi-zsy/MMUIE|
+|Re-DocRED||
+|DWIE||
+|SciERC||
 
 ## Experiments
 ### 1) fine-tuning
