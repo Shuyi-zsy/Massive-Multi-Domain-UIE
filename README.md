@@ -2,6 +2,17 @@
 This repository contains the code of our research paper MMUIE[]
 
 ## Installation
+To ensure a clean setup and avoid dependency conflicts, it is highly recommended to use a virtual environment (venv or conda).
+```
+# Create the environment
+conda create -n my_env_name python=3.10
+
+# Activate the environment
+conda activate my_env_name
+
+# Install Dependencies
+pip install -r requirements.txt
+```
 
 ## Data
 |Dataset|Link|
@@ -14,7 +25,7 @@ This repository contains the code of our research paper MMUIE[]
 ## Experiments
 
 [//]: # (训练好的模型可以在https://huggingface.co/shuyi-zsy/MMUIE上找到。如果需要使用自己的数据进行训练，可以按照下面的步骤进行。)
-The trained models can be found at https://huggingface.co/shuyi-zsy/DocUIE. If you need to train with your own data, you can follow the steps below.
+The trained models can be found at https://huggingface.co/shuyi-zsy/DocUIE. If you need to train with custom data, you can follow the steps below. Alternatively, for convenience, you may use automated pipelines, such as [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory) for inference. Simply modify the model and dataset parameters.
 ### 1) fine-tuning
 ```
 cd bash
